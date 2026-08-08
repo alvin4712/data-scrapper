@@ -78,7 +78,3 @@ Este repositório contém um arquivo `LICENSE` com direitos reservados. Consulte
 - Abra issues para bugs ou pedidos de funcionalidades.
 - Envie pull requests com descrição clara e testes quando aplicável.
 
----
-
-Se quiser, eu atualizo o `pom.xml` (campos `url`, `scm`, `developers`) e adiciono instruções de deploy ou um script Dockerfile.
-
